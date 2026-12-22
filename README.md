@@ -6,6 +6,6 @@ Un jeu de construction et de défense pour les enfants à partir de 8 ans, gratu
 
 ## Télécharger
 
-**[Télécharger la dernière version](https://github.com/PierrickHus/neapolis-public/releases/latest)** pour Windows, Mac ou Linux. Les étapes d'installation sont sur la même page.
+**[Télécharger la dernière version](https://github.com/PierrickHus/neapolis-jeu/releases/latest)** pour Windows, Mac ou Linux. Les étapes d'installation sont sur la même page.
 
 Ce dépôt ne contient que les fichiers à télécharger.
